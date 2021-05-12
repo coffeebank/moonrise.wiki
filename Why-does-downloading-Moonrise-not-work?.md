@@ -41,6 +41,8 @@ Next, you'll need to build the website from your text files. You'll need to do t
 
 ### 3. Edit the `#####.md` text files
 
+http://localhost:4000 is a "fake domain name" using your local computer network to allow your computer to display the website, as if it was live on the Internet. Without this, you won't be able to see Moonrise.
+
 After you make a change, just reload http://localhost:4000. Jekyll will automatically build your website while it's running.
 
 To exit out of Jekyll, press "Ctrl+C" in the window and it'll stop.
