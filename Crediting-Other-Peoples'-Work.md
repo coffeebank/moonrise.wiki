@@ -4,10 +4,11 @@ Hi! Welcome to this brief guide on "attribution".
 
 ## Why do I have to credit other people for their work?
 
-First of all, because it's the norm. Programmers spent hard work on making code, and they share it for free to everyone. It's just nice manners.
+First of all, because it's good manners. Programmers spend time coding, and they share it for free to everyone.
 
-Second of all, because you legally have to. Most GitHub repos have a "LICENSE.md" file that let you know what you need to do, or they can legally sue you if they want....
-* Moonrise uses the MIT License, which just means putting "This website is powered by Moonrise by coffeebank" or something similar somewhere on your site :) Otherwise, you're free to do anything at all with my code.
+Second of all, because you legally have to. Most GitHub repos have a `LICENSE` file; if not, it means it's private code that you can't use.
+
+Moonrise uses the MIT License, which basically lets you do anything with my code for free. But do pay attention whenever you're looking at other peoples' code....
 
 <br>
 
