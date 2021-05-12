@@ -15,7 +15,7 @@ Second of all, because you legally have to. Most GitHub repos have a "LICENSE.md
 
 **This is a big no-no: DO NOT STEAL IMAGES FROM GOOGLE, OTHER WEBSITES, OR OTHER PEOPLE.**
 
-[Hear Tom Scott talk about how you can get sued for hundreds or thousands of dollars.](https://www.youtube.com/watch?v=1Jwo5qc78QU&t=608s)
+[Hear Tom Scott talk about how you can get sued for big money.](https://www.youtube.com/watch?v=1Jwo5qc78QU&t=608s)
 
 Moonrise's demo website uses fully free images from <https://unsplash.com>. To find images that are fully and truly free, look for the words "royalty-free", "libre", or "free as in freedom".
 
