@@ -6,7 +6,7 @@ Instead, it uses text files (in Markdown format), which makes editing files on G
 
 ## What does this mean?
 
-- You will be editing regular text files (in [Markdown format](https://guides.github.com/features/mastering-markdown/))
+- You will be editing regular text files (in [Markdown format](https://guides.github.com/features/mastering-markdown/)) from the GitHub website
 - You will need to process these text files using Jekyll
   - *GitHub does this automatically*
 - The processed text files need to be hosted at a domain (such as example.com)
