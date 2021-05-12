@@ -32,7 +32,7 @@ First, you'll need Jekyll, because that is what processes the text files into a 
 
 ### 2. Run some commands
 
-Next, you'll need to build the website from your text files.
+Next, you'll need to build the website from your text files. You'll need to do this every time you want to edit or see your website from your computer.
 
 1. Open the moonrise folder in File Explorer, type "cmd" in [the URL bar](https://imgcdn.maketecheasier.com/2015/10/delete-file-explorer-address-bar-history-featured.jpg) and press Enter  
 2. Type these commands one line at a time:  
@@ -43,7 +43,7 @@ Next, you'll need to build the website from your text files.
 
 After you make a change, just reload http://localhost:4000. Jekyll will automatically build your website while it's running.
 
-To exit out of Jekyll serve mode, press "Ctrl+C" in the window and it'll stop.
+To exit out of Jekyll, press "Ctrl+C" in the window and it'll stop.
 
 <br>
 
