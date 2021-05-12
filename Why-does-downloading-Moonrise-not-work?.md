@@ -1,0 +1,74 @@
+Moonrise was built with GitHub Pages in mind. **This means it doesn't use regular HTML files.**
+
+Instead, it uses text files (in Markdown format), which makes editing files on GitHub fast and easy!
+
+<br>
+
+## What does this mean?
+
+- You will be editing regular text files (in [Markdown format](https://guides.github.com/features/mastering-markdown/))
+- You will need to process these text files using Jekyll
+  - *GitHub does this automatically*
+- The processed text files need to be hosted at a domain (such as example.com)
+  - *GitHub does this automatically*
+
+<br>
+
+## How does it work if I use GitHub Pages?
+
+Follow the instructions on the homepage, and you're done! GitHub Pages automatically converts the text files into a website for you, and then hosts it for free (!!)
+
+<br>
+
+## How does it work if I want to edit my website on my computer?
+
+### 1. Download Stuff
+
+First, you'll need Jekyll, because that is what processes the text files into a website. [Mac OS/Linux users click here](https://jekyllrb.com/docs/installation/). [Video walkthrough for Windows here](https://youtube.com/watch?v=HlfvhkDuicc).
+1. [Download Ruby+Devkit](https://rubyinstaller.org/downloads/) - With Devkit, click whichever is in bold
+1. Run the `ridk install` step on the last stage of the installation wizard
+1. Run "Command Prompt" by searching for it from the Start Menu, then type `gem install jekyll bundler`
+1. Check if Jekyll has been installed properly by typing `jekyll -v`
+
+### 2. Run some commands
+
+Next, you'll need to build the website from your text files.
+
+1. Open the moonrise folder in File Explorer, type "cmd" in [the URL bar](https://imgcdn.maketecheasier.com/2015/10/delete-file-explorer-address-bar-history-featured.jpg) and press Enter  
+2. Type these commands one line at a time:  
+```bundle update```  
+```bundle exec jekyll serve```
+
+### 3. Edit the `wksvjxd.md` text files
+
+After you make a change, just reload http://localhost:4000. Jekyll will automatically build your website while it's running.
+
+To exit out of Jekyll serve mode, press "Ctrl+C" in the window and it'll stop.
+
+<br>
+
+## How do I upload my site back to GitHub?
+
+If you have Git installed, you probably know how to work out a seamless solution. But if you don't, just upload the changed files back to GitHub! GitHub will take care of everything.
+
+<br>
+
+## What about exporting my website to a different domain/website hosting?
+
+### 1. Update `_config.yml`
+
+If you have a custom domain name, change the `_config.yml` so that:
+- `url: "https://yourdomain.com"`
+- `baseurl: ""` *(empty quotes)*
+
+### 2. Build your website
+
+1. Open the moonrise folder in File Explorer, type "cmd" in the URL bar and press Enter  
+
+2. Type these commands one line at a time:  
+```bundle update```  
+```bundle exec jekyll build```
+
+### 2. Upload the HTML files somewhere
+
+The HTML files are in the `_site` folder
