@@ -39,7 +39,7 @@ Next, you'll need to build the website from your text files. You'll need to do t
 ```bundle update```  
 ```bundle exec jekyll serve```
 
-### 3. Edit the `wksvjxd.md` text files
+### 3. Edit the `#####.md` text files
 
 After you make a change, just reload http://localhost:4000. Jekyll will automatically build your website while it's running.
 
