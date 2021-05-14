@@ -1,3 +1,9 @@
+> Questions:  
+> **How do I edit Moonrise locally/on my PC?**  
+> **Why does downloading Moonrise not work?**  
+
+<br>
+
 Moonrise was built with GitHub Pages in mind. **This means it doesn't use regular HTML files.**
 
 Instead, it uses text files (in Markdown format), which makes editing files on GitHub fast and easy!
