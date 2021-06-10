@@ -29,11 +29,11 @@ baseurl: "/moonrise"
 
 The way this code works is that there is a domain (url) setting, and a folderpath (baseurl) setting, for if you want to host Moonrise on a `https://domain.com/folderpath` formatted domain.
 
-To host it on your own `domain.com` itself, change the settings to as follows, replacing "yourcustomdomain" with your custom domain:
+To host it on your own `domain.com` itself, change the settings to as follows:
 
 ```
 url: "https://yourcustomdomain.com"
 baseurl: ""
 ```
 
-**Make sure that the "url" field does NOT have a / at the end.**
+**Make sure that the "url" field does NOT have a / at the end.** Replace `yourcustomdomain` with your custom domain.
