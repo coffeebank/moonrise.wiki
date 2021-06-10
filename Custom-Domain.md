@@ -27,9 +27,9 @@ url: "https://coffeebank.github.io"
 baseurl: "/moonrise"
 ```
 
-The way this code works is that there is a domain (url) setting, and a folderpath (baseurl) setting, for if you want to host Moonrise on a `https://yourcustomdomain.com/folderpath` formatted domain.
+The way this code works is that there is a domain (url) setting, and a folderpath (baseurl) setting, for if you want to host Moonrise on a `https://domain.com/folderpath` formatted domain.
 
-To host it on your own `yourcustomdomain.com` itself, change the settings to as follows:
+To host it on your own `domain.com` itself, change the settings to as follows, replacing "yourcustomdomain" with your custom domain:
 
 ```
 url: "https://yourcustomdomain.com"
