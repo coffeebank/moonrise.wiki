@@ -36,4 +36,6 @@ url: "https://yourcustomdomain.com"
 baseurl: ""
 ```
 
-**Make sure that the "url" field does NOT have a / at the end.** Replace `yourcustomdomain` with your custom domain.
+**Make sure that the "url" field does NOT have a / at the end.**
+
+Replace `yourcustomdomain` with your custom domain.
