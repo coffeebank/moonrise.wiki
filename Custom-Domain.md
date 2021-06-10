@@ -9,7 +9,9 @@ GitHub Pages and Moonrise make using your own domain fast and easy.
 
 First, you need to direct GitHub Pages (which is hosting Moonrise) to point to the custom domain name you own. Follow this guide to make sure your DNS settings and GitHub repo settings are set up properly.
 
-> [GitHub: Managing a custom domain for your GitHub Pages site](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site)
+> [Managing a custom domain for your GitHub Pages site (GitHub)](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site)
+
+<br>
 
 ## 2. Setting up Moonrise
 
