@@ -4,11 +4,11 @@ See the sidebar for tutorials on common things you might want to do with Moonris
 
 ## Tutorials
 
-- [Custom Domain](https://github.com/coffeebank/moonrise/wiki/Custom-Domain)
-- [Editing Moonrise off GitHub](https://github.com/coffeebank/moonrise/wiki/Editing-Moonrise-off-GitHub)
-- [Page Redirects](https://github.com/coffeebank/moonrise/wiki/Redirects)
+- [How do I set a custom domain?](https://github.com/coffeebank/moonrise/wiki/Custom-Domain)
+- [How do I edit Moonrise locally/on my PC?](https://github.com/coffeebank/moonrise/wiki/Editing-Moonrise-off-GitHub)
+- [How do I create a Page Redirect?](https://github.com/coffeebank/moonrise/wiki/Redirects)
 
-## Notes
+### Notes
 
 - `docs/media` folder: [replace `favicon.ico`, `apple-touch-...`, and the two `android-chrome-...`](https://favicon.io/favicon-converter/) with [your own logo](https://unsplash.com)
 - `docs` folder: [update `_config.yml`](docs/_config.yml) with siteNav links to use extra pages
