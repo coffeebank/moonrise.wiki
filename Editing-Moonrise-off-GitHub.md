@@ -1,5 +1,6 @@
 > Questions:  
 > **How do I edit Moonrise locally/on my PC?**  
+> **How do I host Moonrise on a different service?**  
 > **Why does downloading Moonrise not work?**  
 
 <br>
@@ -30,7 +31,8 @@ Follow the instructions on the homepage, and you're done! GitHub Pages automatic
 
 ### 1. Download Stuff
 
-First, you'll need Jekyll, because that is what processes the text files into a website. [Mac OS/Linux users click here](https://jekyllrb.com/docs/installation/). [Video walkthrough for Windows here](https://youtube.com/watch?v=HlfvhkDuicc).
+First, you'll need Jekyll, because that is what processes the text files into a website. [Mac OS/Linux users click here](https://jekyllrb.com/docs/installation/). [Video walkthrough for Windows here](https://youtube.com/watch?v=HlfvhkDuicc). Guide below is for Windows:
+
 1. [Download Ruby+Devkit](https://rubyinstaller.org/downloads/) - With Devkit, click whichever is in bold
 1. Run the `ridk install` step on the last stage of the installation wizard
 1. Run "Command Prompt" by searching for it from the Start Menu, then type `gem install jekyll bundler`
@@ -47,17 +49,21 @@ Next, you'll need to build the website from your text files. You'll need to do t
 
 ### 3. Edit the `#####.md` text files
 
-http://localhost:4000 is a "fake domain name" using your local computer network to allow your computer to display the website, as if it was live on the Internet. Without this, you won't be able to see Moonrise.
+http://localhost:4000/moonrise/ is a "fake domain name" using your local computer network to allow your computer to display the website, as if it was live on the Internet. Without this, you won't be able to see Moonrise.
 
-After you make a change, just reload http://localhost:4000. Jekyll will automatically build your website while it's running.
+After you make a change, just reload http://localhost:4000/moonrise/. Jekyll will automatically build your website while it's running.
 
-To exit out of Jekyll, press "Ctrl+C" in the window and it'll stop.
+To exit out of Jekyll, press "Ctrl+C" in the Command Prompt window and it'll stop.
 
 <br>
 
 ## How do I upload my site back to GitHub?
 
-If you have Git installed, you probably know how to work out a seamless solution. But if you don't, just upload the changed files back to GitHub! GitHub will take care of everything.
+If you have Git installed, you probably know how to work out a seamless solution.
+
+If you don't, just upload the changed files back to GitHub! GitHub will take care of everything.
+
+Optionally, you can [download GitHub Desktop](https://desktop.github.com/) to keep your whole repo downloaded and synced. When prompted, choose the option to make your own copy of Moonrise.
 
 <br>
 
