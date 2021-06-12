@@ -4,9 +4,14 @@ See the sidebar for tutorials on common things you might want to do with Moonris
 
 ## Tutorials
 
-- [How do I set a custom domain?](https://github.com/coffeebank/moonrise/wiki/Custom-Domain)
-- [How do I edit Moonrise locally/on my PC?](https://github.com/coffeebank/moonrise/wiki/Editing-Moonrise-off-GitHub)
-- [How do I create a Page Redirect?](https://github.com/coffeebank/moonrise/wiki/Redirects)
+- [Custom Domain](https://github.com/coffeebank/moonrise/wiki/Custom-Domain)
+  - How do I set a custom domain?
+- [Editing Moonrise off GitHub](https://github.com/coffeebank/moonrise/wiki/Editing-Moonrise-off-GitHub)
+  - How do I edit Moonrise locally/on my PC?
+  - How do I host Moonrise on a different service?
+  - Why does downloading Moonrise not work?
+- [Redirects](https://github.com/coffeebank/moonrise/wiki/Redirects)
+  - How do I create a Page Redirect?
 
 #### Notes
 
