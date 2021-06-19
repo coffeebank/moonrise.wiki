@@ -9,7 +9,7 @@ Most GitHub repos have a `LICENSE` file; if not, it means it's private code that
 Moonrise uses the MIT License, which basically lets you do anything with my code for free, with attribution. It'd really help me out if you add a short blurb somewhere with a link back, like so:
 
 ```
-[This website is made with Moonrise by coffeebank](https://github.com/coffeebank/moonrise)
+[This website is made with Moonrise](https://github.com/coffeebank/moonrise)
 ```
 
 Programmers spend time coding, and they share it for free to everyone. Do pay attention to licenses when you're looking at other peoples' code, or programmers do have the right to sue for intellectual property theft....
