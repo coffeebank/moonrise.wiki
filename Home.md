@@ -1,7 +1,5 @@
 Welcome to the Moonrise wiki!
 
-See the sidebar for tutorials on common things you might want to do with Moonrise.
-
 ## Tutorials
 
 - [Custom Domain](https://github.com/coffeebank/moonrise/wiki/Custom-Domain)
