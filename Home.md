@@ -10,6 +10,10 @@ See the sidebar for tutorials on common things you might want to do with Moonris
   - How do I edit Moonrise locally/on my PC?
   - How do I host Moonrise on a different service?
   - Why does downloading Moonrise not work?
+- [Legal](https://github.com/coffeebank/moonrise/wiki/Legal)
+  - What does it mean to "Add credits" for someone's work?
+  - What images can I use?
+  - What do I need to include in my website Privacy Policy?
 - [Redirects](https://github.com/coffeebank/moonrise/wiki/Redirects)
   - How do I create a Page Redirect?
 
