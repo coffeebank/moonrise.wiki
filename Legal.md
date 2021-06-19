@@ -26,6 +26,7 @@ Moonrise's demo website uses fully free images from <https://unsplash.com>. To f
 
 Last I checked, Minecraft allows players to share screenshots of their creations. But I am not a lawyer, and this is not legal advice.
 
+<br>
 
 ## What do I need to include in my website Privacy Policy?
 
