@@ -1,6 +1,9 @@
-Hi! Welcome to this brief overview on making sure you're staying on the legal side of things.
+**Questions**
+- [What does it mean to "Add credits" for someone's work?](#what-does-it-mean-to-add-credits-for-someones-work)
+- [What images can I use?](#what-images-can-i-use)
+- [What do I need to include in my website Privacy Policy?](#what-do-i-need-to-include-in-my-website-privacy-policy)
 
-<br>
+--
 
 ## What does it mean to "Add credits" for someone's work?
 
