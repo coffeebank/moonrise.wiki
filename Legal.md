@@ -25,3 +25,11 @@ Programmers spend time coding, and they share it for free to everyone. Do pay at
 Moonrise's demo website uses fully free images from <https://unsplash.com>. To find images that are fully and truly free, look for the words "royalty-free", "libre", or "free as in freedom".
 
 Last I checked, Minecraft allows players to share screenshots of their creations. But I am not a lawyer, and this is not legal advice.
+
+
+## What do I need to include in my website Privacy Policy?
+
+This usually varies. Moonrise was built to be a simple, read-only site. **I am not a lawyer, and this is not legal advice.** However, here are some things to consider:
+
+- If you've **enabled Google Analytics** in Moonrise, [you are required to note this in a Privacy Policy for your website, under your contract with Google.](https://support.google.com/analytics/answer/7318509)
+- The **Discord embed by Widgetbot** contains proprietary trackers. There currently isn't a way to disable this in Moonrise yet, so it is recommended to note that Widgetbot tracks all visitors when they visit the homepage.
