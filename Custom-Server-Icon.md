@@ -10,6 +10,7 @@
 
 You can get sued for big money. You have been warned.
 
+<br>
 
 ## Creating logo files
 
