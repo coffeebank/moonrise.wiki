@@ -1,3 +1,5 @@
+## [Main Moonrise Wiki: https://github.com/coffeebank/moonrise/wiki](https://github.com/coffeebank/moonrise/wiki)
+
 Welcome to the Moonrise wiki!
 
 ## Tutorials
